@@ -1,3 +1,9 @@
+![make.fun bounty](https://make.fun/badge/best-flight-game-20261219-1200.svg)
+![make.fun rank](https://make.fun/badge/best-flight-game-20261219-1200/Airdropwin/surat-musim-hujan-flight-game-20261219/rank.svg)
+![make.fun reward](https://make.fun/badge/best-flight-game-20261219-1200/Airdropwin/surat-musim-hujan-flight-game-20261219/reward.svg)
+
+Entered in the make.fun bounty [Make the best flight game](https://make.fun/bounty/best-flight-game-20261219-1200).
+
 ![Repository size](https://img.shields.io/github/repo-size/Airdropwin/surat-musim-hujan-flight-game-20261219)
 ![Last commit](https://img.shields.io/github/last-commit/Airdropwin/surat-musim-hujan-flight-game-20261219)
 ![License](https://img.shields.io/github/license/Airdropwin/surat-musim-hujan-flight-game-20261219)
